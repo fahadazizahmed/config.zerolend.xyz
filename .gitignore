@@ -35,4 +35,4 @@ yarn-error.log*
 *.tsbuildinfo
 
 temp_interactive_push.bat
-.env
+config.bat
